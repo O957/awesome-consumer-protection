@@ -100,6 +100,7 @@ _A curated[^curation_details] list of awesome resources on consumer protection[^
 10. [ShrinkWatch EU](https://emirmrkaljevic.github.io/shrinkwatch-eu/): Free, open-source browser extension that shows the price per kg or litre on EU grocery shops and warns when a pack gets smaller for the same price. Data stays in the browser; no account and no tracking. Also on [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/shrinkwatch-eu/).
 11. [truediscount](https://emirmrkaljevic.github.io/truediscount/): Free, open-source browser extension that checks whether an EU shop discount is measured against the shop's lowest price of the last 30 days (Omnibus rule). Price history stays on the device; no account and no tracking. Also on [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/truediscount/).
 12. [Paperwork Rules Guide — Return Shipping Documents](https://paperworkrulesguide.com/us/shipping/return-shipping-documents-claims-matrix/): Free US reference comparing nine return-shipping documents, what each proves, and seller-versus-carrier claim records; cites USPS, UPS, FedEx and FTC sources.
+13. [StoreAtlas Store Checker](https://storeatlas.cc/check): Free, no-login checker that compares a shopping site's domain against 1,393 editor-verified official brand stores to flag lookalike shops; a domain-match signal, not a safety certification, and checks run in the browser with nothing stored.
 
 ## Privacy & Data Protection
 
