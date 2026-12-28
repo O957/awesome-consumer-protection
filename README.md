@@ -101,6 +101,7 @@ _A curated[^curation_details] list of awesome resources on consumer protection[^
 11. [truediscount](https://emirmrkaljevic.github.io/truediscount/): Free, open-source browser extension that checks whether an EU shop discount is measured against the shop's lowest price of the last 30 days (Omnibus rule). Price history stays on the device; no account and no tracking. Also on [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/truediscount/).
 12. [Paperwork Rules Guide — Return Shipping Documents](https://paperworkrulesguide.com/us/shipping/return-shipping-documents-claims-matrix/): Free US reference comparing nine return-shipping documents, what each proves, and seller-versus-carrier claim records; cites USPS, UPS, FedEx and FTC sources.
 13. [StoreAtlas Store Checker](https://storeatlas.cc/check): Free, no-login checker that compares a shopping site's domain against 1,393 editor-verified official brand stores to flag lookalike shops; a domain-match signal, not a safety certification, and checks run in the browser with nothing stored.
+14. [Are UAE sale prices real?](https://findcheaperuae.com/are-uae-sales-real): Free, no-login study of 16,565 discounted products at 52 online stores in the United Arab Emirates, each compared with the same store's price on 22 November 2026: 33% cost less, 48% the same and 18% more. The method and limits are on the page, the figures are on [GitHub](https://github.com/findcheaperuae/uae-price-data); UAE only.
 
 ## Privacy & Data Protection
 
