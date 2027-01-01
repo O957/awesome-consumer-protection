@@ -33,6 +33,7 @@ _A curated[^curation_details] list of awesome resources on consumer protection[^
 
 1. [State Attorneys General - Consumer Protection](https://www.naag.org/issues/consumer-protection/): State-level consumer protection enforcement and mediation.
 2. [State Consumer Protection Offices](https://www.usa.gov/state-consumer): Directory of state consumer protection agencies.
+3. [Real Estate License Lookup by State](https://realtorsmatch.com/real-estate-license-lookup): Free, no-login page that links to the official real estate license search of every US state and DC, with the first step for each and what active, inactive, expired and suspended mean.
 
 ### International
 
