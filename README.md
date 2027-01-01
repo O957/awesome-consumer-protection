@@ -59,6 +59,7 @@ _A curated[^curation_details] list of awesome resources on consumer protection[^
 5. [Sedgwick US Recall Index](https://www.sedgwick.com/product-recall/insights/us-index/): Quarterly reports on product recall trends.
 6. [Recall Kitchen](https://recallkitchen.com): Free tool to search government recall notices (CPSC, FDA, USDA FSIS, NHTSA, Health Canada) by keyword, UPC, product name, make and model, or photo (beta), and save what you own to see new matches.
 7. [Recall Radar](https://github.com/theluckystrike/recall-radar): Free, open-source (MIT) voice tool that checks NHTSA vehicle, CPSC product and FDA food and drug recalls and answers in one short spoken reply, with a watch list that reports only new recalls. It has a web demo that simulates Alexa+, and it never says a product is safe when nothing is found. U.S. recalls only; built for an Amazon developer hackathon.
+8. [RecallSourcebook](https://chumzygood.github.io/recallsourcebook/): Free, unofficial directory of recent U.S. consumer product, food, and drug recalls published by CPSC and FDA, searchable and filterable by agency, FDA class, hazard, and state, with an FDA Class I page, RSS feeds, and a JSON summary; every listing links to the official agency notice. Disclosure: self-submission; the directory is operated by the submitter.
 
 ## Financial Consumer Protection
 
