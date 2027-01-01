@@ -2,13 +2,13 @@
 
 A curated[^curation_details] list of awesome resources on consumer protection[^definition_consumer_protection].
 
-![](./assets/consumer_protection.png) [^image_attribution]
+![](./assets/consumer_protection.jpg) [^image_attribution]
 
 [^definition_consumer_protection]: (from Wikipedia, see citation at the bottom) **Consumer protection** is the practice of safeguarding buyers of goods and services, and the public, against unfair practices in the marketplace. Consumer protection measures are often established by law. Such laws are intended to prevent businesses from engaging in fraud or specified unfair practices in order to gain an advantage over competitors or to mislead consumers. They may also provide additional protection for the general public which may be impacted by a product (or its production) even when they are not the direct buyer or consumer of that product. CITATION: Wikipedia contributors. "Consumer protection." Wikipedia. Last modified January 15, 2026. Accessed February 2, 2026. <https://en.wikipedia.org/wiki/Consumer_protection>.
 
-[^curation_details]: This list follows specific scoping guidelines. **Government Agencies** covers federal, state, and international consumer protection authorities. **Organizations** features nonprofit advocacy groups. **Recall Databases & Safety Alerts** lists recall and safety-alert databases across agencies. **Reporting Tools & Complaint Systems** covers fraud-reporting platforms and complaint-intake tools. **Financial Consumer Protection** includes financial complaint and counseling resources. **Privacy & Data Protection** covers digital rights and identity theft resources. **Legal Resources** includes attorney directories and legal aid. **Senior & Vulnerable Populations** lists resources for at-risk groups. **Education** includes consumer guides and financial education tools.
+[^curation_details]: This list follows specific scoping guidelines. **Government Agencies** covers federal, state, and international consumer protection authorities. **Organizations** features nonprofit advocacy groups. **Recall Databases & Safety Alerts** lists recall and safety-alert databases across agencies. **Reporting Tools & Complaint Systems** covers fraud-reporting platforms and complaint-intake tools. **Financial Consumer Protection** includes financial complaint and counseling resources. **Privacy & Data Protection** covers digital rights and identity theft resources. **Legal Resources** includes attorney directories and legal aid. **Senior & Vulnerable Populations** lists resources for at-risk groups. **Education** includes consumer guides and financial education tools. Entries marked :octocat: have their source on GitHub.
 
-[^image_attribution]: Image via Wikimedia Commons (Public domain), credit: Consumer Financial Protection Bureau. Source: <https://commons.wikimedia.org/wiki/File:Consumer_Financial_Protection_Bureau_homepage_screenshot_February_2025.png>.
+[^image_attribution]: Image: [Shopping carts](https://commons.wikimedia.org/wiki/File:Clark_Young_2016-09-30_(Unsplash_ueZXMrZFFKQ).jpg) by Clark Young, via Wikimedia Commons (originally Unsplash), released under [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Cropped to a banner from the original.
 
 ## Contents
 
@@ -53,7 +53,7 @@ A curated[^curation_details] list of awesome resources on consumer protection[^d
 - [USDA Food Safety Recalls](https://www.fsis.usda.gov/recalls) - Meat, poultry, and egg product recalls.
 - [Sedgwick US Recall Index](https://www.sedgwick.com/product-recall/insights/us-index/) - Quarterly reports on product recall trends.
 - [Recall Kitchen](https://recallkitchen.com) - Free tool to search government recall notices (CPSC, FDA, USDA FSIS, NHTSA, Health Canada) by keyword, UPC, product name, make and model, or photo (beta), and save what you own to see new matches.
-- [Recall Radar](https://github.com/theluckystrike/recall-radar) - Free, open-source (MIT) voice tool that checks NHTSA vehicle, CPSC product and FDA food and drug recalls and answers in one short spoken reply, with a watch list that reports only new recalls. It has a web demo that simulates Alexa+, and it never says a product is safe when nothing is found. U.S. recalls only; built for an Amazon developer hackathon.
+- :octocat: [Recall Radar](https://github.com/theluckystrike/recall-radar) - Free, open-source (MIT) voice tool that checks NHTSA vehicle, CPSC product and FDA food and drug recalls and answers in one short spoken reply, with a watch list that reports only new recalls. It has a web demo that simulates Alexa+, and it never says a product is safe when nothing is found. U.S. recalls only; built for an Amazon developer hackathon.
 
 ## Reporting Tools & Complaint Systems
 
