@@ -120,6 +120,7 @@ A curated[^curation_details] list of awesome resources on consumer protection[^d
 - [Paperwork Rules Guide — Return Shipping Documents](https://paperworkrulesguide.com/us/shipping/return-shipping-documents-claims-matrix/) - Free US reference comparing nine return-shipping documents, what each proves, and seller-versus-carrier claim records; cites USPS, UPS, FedEx and FTC sources.
 - [StoreAtlas Store Checker](https://storeatlas.cc/check) - Free, no-login checker that compares a shopping site's domain against 1,393 editor-verified official brand stores to flag lookalike shops; a domain-match signal, not a safety certification, and checks run in the browser with nothing stored.
 - [Steam Profile Trust Check](https://steamvaults.org/tools/steam-profile-trust-check) - Free, no-login check of a Steam profile's public data before an item trade: ban flags, account age, level, privacy, and a match against SteamRep's 2024 archive of banned and caution profiles. The archive has no entries after 2024, private profiles hide some of the data, and a clean result does not mean a trade is safe. Run by SteamVaults, an independent commercial Steam service not affiliated with Valve.
+- [Cash Advance Cost Calculator](https://overdraftapps.github.io/cash-advance-cost-calculator/) - Free, no-login calculator that shows a published US cash advance app limit, monthly fee, and a $100 example cost, with a public fee table. It is a comparison tool, not a lender.
 
 ## People
 
